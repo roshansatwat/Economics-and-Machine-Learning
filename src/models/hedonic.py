@@ -1,0 +1,1 @@
+"""Hedonic regression baseline."""
